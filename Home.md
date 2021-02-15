@@ -4,3 +4,4 @@ Welcome to the splr wiki!
 
 - Drop the idea that the restart sequence should be resettable.
 - Activities should be bounded.
+- Staging is a mechanism to focus on some vars. For now, we don't have any good criteria to distinguish good candidates except var activity. So this should be a method to select or restrict vars ***out of highly activated vars***.
